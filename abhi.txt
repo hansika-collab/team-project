@@ -2,3 +2,4 @@ hlo
 play
 sleep
 school
+home
